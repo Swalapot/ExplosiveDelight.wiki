@@ -33,15 +33,19 @@
 
 ### ![PowderDessert-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/10cede3f-d2a1-44da-b7be-92ea377d9503) **- Powder Dessert -**
 * Has a nutritional value of 10  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
-* A saturation of 7.6
+* And a saturation of 7.6
+
+### ![SpicyPancake-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5079dc4b-3ee2-4cb0-81d1-4b14cab4b865) **- Spicy Pancake -**
+* Has a nutritional value of 6 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/4f19f218-b9f4-4fc0-8e7c-e7086268dbd1)
+* And a saturation of 10.5
 
 ### ![TheCakeIsALie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f9fcc21d-97d5-4732-b15a-9076c79d75ba) **- TNT Cake -**
 * Has a nutritional value of -1 (explosion) ![tnt_side](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/c6594de6-1e77-48be-8a03-1a383726bc18)
-* A saturation of 0 (not healthy) ![notHealthy-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3853b78c-4260-44f7-8d90-ad95277fa372)
+* And a saturation of 0 (not healthy) ![notHealthy-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3853b78c-4260-44f7-8d90-ad95277fa372)
 
 ### ![TNTCookie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/d92efe58-678c-4d61-b3ba-df5aca51e00a) **- TNT Cookie -**
 * Has a nutritional value of 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
-* A saturation of 1
+* And a saturation of 1
 
 ### ![TNTpowder-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3c4cab3d-b742-4c2e-aa5c-6a5cc3517e22) **- TNTPowder -**
 * A little piece of an TNT
