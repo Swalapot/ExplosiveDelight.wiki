@@ -24,7 +24,7 @@
 
 ### ![pepperSeeds-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/fca17f05-9bd8-4ec0-b002-0ca64c33dc16) **- Semillas de pimiento -** 
 * Si le das click derecho a un bloque donde pueda ver un cultivo puedes crecer pimiento
-* No es una comida
+* No apto para el consumo de Steve/Humano
 
 ### ![PepperSoup-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/9fff385d-554f-4457-b973-2588f45ecfca) **- Sopa de pimiento -** 
 * Tiene un valor nutricional de 8 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/711c05a0-c68c-484f-a0cd-378c5894dac0)
@@ -45,4 +45,4 @@
 
 ### ![TNTpowder-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3c4cab3d-b742-4c2e-aa5c-6a5cc3517e22) **- Pólvora de TNT -**
 * Una pieza pequeña de la parte una TNT le añade un sabor mas picante a la comida
-* No es una comida
+* No apto para el consumo de Steve/Humano
