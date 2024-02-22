@@ -39,7 +39,7 @@
 * Has a nutritional value of -1 (explosion) ![tnt_side](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/c6594de6-1e77-48be-8a03-1a383726bc18)
 * A saturation of 0 (not healthy) ![notHealthy-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3853b78c-4260-44f7-8d90-ad95277fa372)
 
-### ![TNTCookie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/d92efe58-678c-4d61-b3ba-df5aca51e00a) **- TNTCookie -**
+### ![TNTCookie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/d92efe58-678c-4d61-b3ba-df5aca51e00a) **- TNT Cookie -**
 * Has a nutritional value of 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
 * A saturation of 1
 
