@@ -44,5 +44,6 @@
 * Y un valor de saturacion de 1
 
 ### ![TNTpowder-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3c4cab3d-b742-4c2e-aa5c-6a5cc3517e22) **- Pólvora de TNT -**
-* Una pieza pequeña de la parte una TNT le añade un sabor mas picante a la comida
+* Un pedazito de una TNT
+* Le añade un sabor mas picante a la comida
 * No apto para el consumo de Steve/Humano
