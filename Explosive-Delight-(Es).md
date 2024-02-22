@@ -36,7 +36,7 @@
 * Y un valor de saturacion de 7.6
 
 ### ![SpicyPancake-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5079dc4b-3ee2-4cb0-81d1-4b14cab4b865) **- Tortita picante -**
-* Tiene un valor nutricional de 10 6 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/4f19f218-b9f4-4fc0-8e7c-e7086268dbd1)
+* Tiene un valor nutricional de 6 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/4f19f218-b9f4-4fc0-8e7c-e7086268dbd1)
 * Y un valor de saturacion de 10.5
 
 ### ![TheCakeIsALie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f9fcc21d-97d5-4732-b15a-9076c79d75ba) **- Pastel TNT -**
