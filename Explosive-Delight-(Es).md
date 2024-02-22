@@ -29,7 +29,7 @@
 ### ![PepperSoup-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/9fff385d-554f-4457-b973-2588f45ecfca) **- Sopa de pimiento -** 
 * Tiene un valor nutricional de 8 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/711c05a0-c68c-484f-a0cd-378c5894dac0)
 * Un valor de saturacion de 8
-* Y da Resistencia al Fuego (00:18) ![fire_resistance-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5805a728-1745-4853-8d91-e7a8e79c2d41)
+* Y da Cuerpo Ignífugo (00:18) ![fire_resistance-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5805a728-1745-4853-8d91-e7a8e79c2d41)
 
 ### ![PowderDessert-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/10cede3f-d2a1-44da-b7be-92ea377d9503) **- Postre de pólvora -**
 * Tiene un valor nutricional de 10  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
