@@ -35,6 +35,10 @@
 * Tiene un valor nutricional de 10  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
 * Y un valor de saturacion de 7.6
 
+### ![SpicyPancake-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5079dc4b-3ee2-4cb0-81d1-4b14cab4b865) **- Spicy Pancake -**
+* Tiene un valor nutricional de 10 6 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/4f19f218-b9f4-4fc0-8e7c-e7086268dbd1)
+* Y un valor de saturacion de 10.5
+
 ### ![TheCakeIsALie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f9fcc21d-97d5-4732-b15a-9076c79d75ba) **- Pastel TNT -**
 * Tiene un valor nutricional de -1 (explosion) ![tnt_side](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/c6594de6-1e77-48be-8a03-1a383726bc18)
 * Y un valor de saturacion de 0 (no es saludable) ![notHealthy-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/3853b78c-4260-44f7-8d90-ad95277fa372)
