@@ -18,7 +18,7 @@
 * Has a nutritional value of 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
 * And a saturation of 1
 
-### ![pepperCut-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f55ef869-4515-429b-8312-f39a1702b640) **- Pepper Cut -**
+### ![pepperCut-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f55ef869-4515-429b-8312-f39a1702b640) **- Pepper Portion -**
 * Has a nutritional value of 1 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/cbaec946-88c8-43e8-bd38-0ec55920402c)
 * And a saturation of 0.25
 
