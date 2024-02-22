@@ -1,5 +1,5 @@
 ### Idioma
-[English](https://github.com/Swalapot/ExplosiveDelight/wiki/_new) | [Español](https://github.com/Swalapot/ExplosiveDelight/wiki/Explosive-Delight-(Es))
+[English](https://github.com/Swalapot/ExplosiveDelight/wiki/Explosive-Delight-(En)) | [Español](https://github.com/Swalapot/ExplosiveDelight/wiki/Explosive-Delight-(Es))
 
 ## « Comidas / Items » 
 ### ![Crepokie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/8651f6f0-d0a6-410a-9c58-1ba846aa9aa3) **- Creepalleta -**
