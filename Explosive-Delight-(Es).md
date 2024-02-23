@@ -18,6 +18,10 @@
 * Tiene un valor nutricional de 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
 * Y un valor de saturacion de 1
 
+### ![PepperJuice-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/2b1ecded-6960-4f4f-b055-d873a2773e98) **- Jugo / Zumo de pimiento -**
+* Tiene un valor nutricional de 6 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/4f19f218-b9f4-4fc0-8e7c-e7086268dbd1)
+* Y un valor de saturacion de 5.6
+
 ### ![pepperCut-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/f55ef869-4515-429b-8312-f39a1702b640) **- Porción de pimiento -**
 * Tiene un valor nutricional de 1 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/cbaec946-88c8-43e8-bd38-0ec55920402c)
 * Y un valor de saturacion de 0.25
