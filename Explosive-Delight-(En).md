@@ -6,6 +6,12 @@
 * Has a nutritional value of 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
 * And a saturation of 0.7
 
+### ![curry-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/731f61a2-9b2d-4275-b64c-92722ccb02fe) **- Curry -**
+* Has a nutritional value of 10 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
+* A saturation of 7.3
+* Gives Fire resistance (00:06) ![fire_resistance-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5805a728-1745-4853-8d91-e7a8e79c2d41)
+* And puts you in fire for 1 second
+
 ### ![Explokie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/d007deb2-a70e-40e4-ac7d-e42bcfbf823c) **- Explokie -**
 * Has a nutritional value of 2 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5919dfbb-ab82-4c17-909e-6f1c977ef5e8)
 * And a saturation of 0.8
@@ -36,7 +42,7 @@
 * And gives Fire resistance (00:18) ![fire_resistance-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5805a728-1745-4853-8d91-e7a8e79c2d41)
 
 ### ![PowderDessert-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/10cede3f-d2a1-44da-b7be-92ea377d9503) **- Powder Dessert -**
-* Has a nutritional value of 10  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
+* Has a nutritional value of 10 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
 * And a saturation of 7.6
 
 ### ![SpicyPancake-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5079dc4b-3ee2-4cb0-81d1-4b14cab4b865) **- Spicy Pancake -**
