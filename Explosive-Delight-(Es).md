@@ -6,6 +6,12 @@
 * Tiene un valor nutricional de 3  ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/21708c55-3699-4de4-8d6b-1bb115c2002f)
 * Y un valor de saturacion de 0.7
 
+### ![curry-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/731f61a2-9b2d-4275-b64c-92722ccb02fe) **- Curry -**
+* Tiene un valor nutricional de 10 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/73d0ff15-5125-46a0-9f84-e66c48d664b8)
+* Un valor de saturacion 7.3
+* Da Cuerpo Ignífugo (00:06) ![fire_resistance-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5805a728-1745-4853-8d91-e7a8e79c2d41)
+* Y te pone en llamas por 1 segundo
+
 ### ![Explokie-export](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/d007deb2-a70e-40e4-ac7d-e42bcfbf823c) **- Exploalleta -**
 * Tiene un valor nutricional de 2 ![food](https://github.com/Swalapot/ExplosiveDelight/assets/155091275/5919dfbb-ab82-4c17-909e-6f1c977ef5e8)
 * Y un valor de saturacion de 0.8
